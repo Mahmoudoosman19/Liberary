@@ -13,7 +13,7 @@ namespace Liberary.Domain.Interface
         Task<IReadOnlyList<T>> GetAllAsync();
         Task<IReadOnlyList<T>> GetAsync(Expression<Func<T, bool>> predicate);
         Task AddAsync(T entity);
-        void Update(T entity);
+        Task Update(T entity);
         void Delete(T entity);
     }
 }

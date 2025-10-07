@@ -149,3 +149,4 @@ D:\Work\Repos\TESTLiberary\TESTLiberary\obj\Debug\net8.0\refint\Liberary.Api.dll
 D:\Work\Repos\TESTLiberary\TESTLiberary\obj\Debug\net8.0\Liberary.Api.pdb
 D:\Work\Repos\TESTLiberary\TESTLiberary\obj\Debug\net8.0\Liberary.Api.genruntimeconfig.cache
 D:\Work\Repos\TESTLiberary\TESTLiberary\obj\Debug\net8.0\ref\Liberary.Api.dll
+D:\Work\Repos\TESTLiberary\TESTLiberary\obj\Debug\net8.0\Liberary.Api.sourcelink.json

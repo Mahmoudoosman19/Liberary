@@ -7,9 +7,9 @@ namespace Liberary.Application.Services
 {
     public class BookService : IBookService
     {
-        private readonly IBookRepository _bookRepo;
+        private readonly IGenericRepository<Book> _bookRepo;
 
-        public BookService(IBookRepository bookRepo)
+        public BookService(IGenericRepository<Book> bookRepo)
         {
             _bookRepo = bookRepo;
         }
@@ -24,11 +24,11 @@ namespace Liberary.Application.Services
             return await _bookRepo.GetByIdAsync(id);
         }
 
-        public async Task<IEnumerable<Book>> GetBooksAfterYear(int year)
-        {
-            var spec = new BooksAfterYearSpecification(year);
-            return await _bookRepo.GetBySpecification(spec);
-        }
+        //public async Task<IEnumerable<Book>> GetBooksAfterYear(int year)
+        //{
+        //    var spec = new BooksAfterYearSpecification(year);
+        //    return await _bookRepo.GetBySpecification(spec);
+        //}
 
         public async Task AddBookAsync(Book book)
         {
@@ -45,14 +45,15 @@ namespace Liberary.Application.Services
 
         public async Task DeleteBookAsync(int id)
         {
-           await _bookRepo.DeleteAsync(id);
+            
+
         }
 
-       
+
 
         public async Task UpdateBookAsync(Book book)
         {
-            await _bookRepo.UpdateAsync(book);
+            await _bookRepo.Update(book);
         }
     }
 }

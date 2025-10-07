@@ -16,3 +16,4 @@ D:\Work\Repos\TESTLiberary\Liberary.Infrastructure\obj\Debug\net8.0\refint\Liber
 D:\Work\Repos\TESTLiberary\Liberary.Infrastructure\obj\Debug\net8.0\Liberary.Infrastructure.pdb
 D:\Work\Repos\TESTLiberary\Liberary.Infrastructure\obj\Debug\net8.0\Liberary.Infrastructure.genruntimeconfig.cache
 D:\Work\Repos\TESTLiberary\Liberary.Infrastructure\obj\Debug\net8.0\ref\Liberary.Infrastructure.dll
+D:\Work\Repos\TESTLiberary\Liberary.Infrastructure\obj\Debug\net8.0\Liberary.Infrastructure.sourcelink.json

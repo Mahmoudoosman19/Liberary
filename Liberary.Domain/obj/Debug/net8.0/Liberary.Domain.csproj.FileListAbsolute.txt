@@ -9,3 +9,4 @@ D:\Work\Repos\TESTLiberary\Liberary.Domain\obj\Debug\net8.0\Liberary.Domain.dll
 D:\Work\Repos\TESTLiberary\Liberary.Domain\obj\Debug\net8.0\refint\Liberary.Domain.dll
 D:\Work\Repos\TESTLiberary\Liberary.Domain\obj\Debug\net8.0\Liberary.Domain.pdb
 D:\Work\Repos\TESTLiberary\Liberary.Domain\obj\Debug\net8.0\ref\Liberary.Domain.dll
+D:\Work\Repos\TESTLiberary\Liberary.Domain\obj\Debug\net8.0\Liberary.Domain.sourcelink.json

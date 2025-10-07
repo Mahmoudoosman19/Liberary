@@ -6,6 +6,7 @@ using Liberary.Domain.Interface;
 using Liberary.Infrastructure.Repository;
 using Liberary.Application.Services;
 using System.Threading.Tasks;
+using Liberary.Domain.Entites;
 
 
 
@@ -26,10 +27,10 @@ namespace Liberary.Api
             builder.Services.AddSwaggerGen();
 
             //Register Service
-            builder.Services.AddScoped<IBookRepository, BookRepository>();
+            builder.Services.AddScoped<IGenericRepository<Book>, GenericRepository<Book>>();
             builder.Services.AddScoped<IBookService, BookService>();
             builder.Services.AddScoped(typeof(IGenericRepository<>), typeof(GenericRepository<>));
-            builder.Services.AddScoped<IUnitOfWork, UnitOfWork>();
+            //builder.Services.AddScoped<IUnitOfWork, UnitOfWork>();
 
             //Mapping Profile
             builder.Services.AddAutoMapper(typeof(MappingProfile));

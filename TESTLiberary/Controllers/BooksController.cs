@@ -14,10 +14,10 @@ namespace TESTLiberary.Controllers
     [ApiController]
     public class BooksController : ControllerBase
     {
-        private readonly IBookService _bookService;
+        private readonly IGenericRepository<Book> _bookService;
         private readonly IMapper _mapper;
 
-        public BooksController(IBookService bookService, IMapper mapper)
+        public BooksController(IGenericRepository<Book> bookService, IMapper mapper)
         {
             _bookService = bookService;
             _mapper = mapper;
@@ -26,27 +26,27 @@ namespace TESTLiberary.Controllers
         [HttpGet]
         public async Task<IActionResult> GetAll()
         {
-            var books = await _bookService.GetAllBooksAsync();
+            var books = await _bookService.GetAllAsync();
             var result = _mapper.Map<IEnumerable<BookDto>>(books);
             return Ok(result);
         }
 
         [HttpGet("{id}")]
-        public IActionResult GetById(int id)
+        public async Task<IActionResult> GetById(int id)
         {
-            var book = _bookService.GetBookByIdAsync(id);
+            var book = await _bookService.GetByIdAsync(id);
             if (book == null)
                 return NotFound();
 
             return Ok(book);
         }
 
-        [HttpGet("after/{year}")]
-        public async Task<IActionResult> GetAfterYear(int year)
-        {
-            var result = await _bookService.GetBooksAfterYear(year);
-            return Ok(result);
-        }
+        //[HttpGet("after/{year}")]
+        //public async Task<IActionResult> GetAfterYear(int year)
+        //{
+        //    var result = await _bookService.GetBooksAfterYear(year);
+        //    return Ok(result);
+        //}
 
         [HttpPost]
         public async Task<IActionResult> Add(CreateBookDto dto)
@@ -54,7 +54,7 @@ namespace TESTLiberary.Controllers
             try
             {
                 var book = _mapper.Map<Book>(dto);
-                await _bookService.AddBookAsync(book);
+                await _bookService.AddAsync(book);
                 var result = _mapper.Map<BookDto>(book);
                 return CreatedAtAction(nameof(GetById), new { id = book.Id }, result);
             }
@@ -76,7 +76,7 @@ namespace TESTLiberary.Controllers
             var book = _mapper.Map<Book>(dtoCreated);
             book.Id = id;
 
-            await _bookService.UpdateBookAsync(book);
+            await _bookService.Update(book);
             return NoContent();
         }
 

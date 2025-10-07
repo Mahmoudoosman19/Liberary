@@ -61,21 +61,5 @@
       }
     ],
     "ReturnTypes": []
-  },
-  {
-    "ContainingType": "TESTLiberary.Controllers.BooksController",
-    "Method": "GetAfterYear",
-    "RelativePath": "api/Books/after/{year}",
-    "HttpMethod": "GET",
-    "IsController": true,
-    "Order": 0,
-    "Parameters": [
-      {
-        "Name": "year",
-        "Type": "System.Int32",
-        "IsRequired": true
-      }
-    ],
-    "ReturnTypes": []
   }
 ]

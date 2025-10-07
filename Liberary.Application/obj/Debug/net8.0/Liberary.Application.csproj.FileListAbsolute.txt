@@ -16,3 +16,4 @@ D:\Work\Repos\TESTLiberary\Liberary.Application\obj\Debug\net8.0\Liberary.Applic
 D:\Work\Repos\TESTLiberary\Liberary.Application\obj\Debug\net8.0\refint\Liberary.Application.dll
 D:\Work\Repos\TESTLiberary\Liberary.Application\obj\Debug\net8.0\Liberary.Application.pdb
 D:\Work\Repos\TESTLiberary\Liberary.Application\obj\Debug\net8.0\ref\Liberary.Application.dll
+D:\Work\Repos\TESTLiberary\Liberary.Application\obj\Debug\net8.0\Liberary.Application.sourcelink.json

@@ -39,7 +39,7 @@ namespace Liberary.Infrastructure.Repository
             await _context.Set<T>().AddAsync(entity);
         }
 
-        public void Update(T entity)
+        public async Task Update(T entity)
         {
             _context.Set<T>().Update(entity);
         }

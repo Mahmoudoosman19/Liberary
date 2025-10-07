@@ -3,26 +3,6 @@
   "WorkspaceRootPath": "D:\\Work\\Repos\\TESTLiberary\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{22953ACA-9A68-46D5-885E-326EF5E706B1}|Liberary.Domain\\Liberary.Domain.csproj|d:\\work\\repos\\testliberary\\liberary.domain\\interface\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{22953ACA-9A68-46D5-885E-326EF5E706B1}|Liberary.Domain\\Liberary.Domain.csproj|solutionrelative:liberary.domain\\interface\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C0694D5C-0806-4D38-823C-FCE88DA2D21F}|Liberary.Infrastructure\\Liberary.Infrastructure.csproj|d:\\work\\repos\\testliberary\\liberary.infrastructure\\repository\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C0694D5C-0806-4D38-823C-FCE88DA2D21F}|Liberary.Infrastructure\\Liberary.Infrastructure.csproj|solutionrelative:liberary.infrastructure\\repository\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A8C00729-AF1E-431D-B632-490FE91722CF}|TESTLiberary\\Liberary.Api.csproj|d:\\work\\repos\\testliberary\\testliberary\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A8C00729-AF1E-431D-B632-490FE91722CF}|TESTLiberary\\Liberary.Api.csproj|solutionrelative:testliberary\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C0694D5C-0806-4D38-823C-FCE88DA2D21F}|Liberary.Infrastructure\\Liberary.Infrastructure.csproj|d:\\work\\repos\\testliberary\\liberary.infrastructure\\repository\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C0694D5C-0806-4D38-823C-FCE88DA2D21F}|Liberary.Infrastructure\\Liberary.Infrastructure.csproj|solutionrelative:liberary.infrastructure\\repository\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{22953ACA-9A68-46D5-885E-326EF5E706B1}|Liberary.Domain\\Liberary.Domain.csproj|d:\\work\\repos\\testliberary\\liberary.domain\\interface\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{22953ACA-9A68-46D5-885E-326EF5E706B1}|Liberary.Domain\\Liberary.Domain.csproj|solutionrelative:liberary.domain\\interface\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{A8C00729-AF1E-431D-B632-490FE91722CF}|TESTLiberary\\Liberary.Api.csproj|d:\\work\\repos\\testliberary\\testliberary\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A8C00729-AF1E-431D-B632-490FE91722CF}|TESTLiberary\\Liberary.Api.csproj|solutionrelative:testliberary\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -31,16 +11,8 @@
       "RelativeMoniker": "D:0:0:{035847E5-AF1B-486C-8D34-45F51ADC44C4}|Liberary.Application\\Liberary.Application.csproj|solutionrelative:liberary.application\\services\\bookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C0694D5C-0806-4D38-823C-FCE88DA2D21F}|Liberary.Infrastructure\\Liberary.Infrastructure.csproj|d:\\work\\repos\\testliberary\\liberary.infrastructure\\repository\\bookrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C0694D5C-0806-4D38-823C-FCE88DA2D21F}|Liberary.Infrastructure\\Liberary.Infrastructure.csproj|solutionrelative:liberary.infrastructure\\repository\\bookrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C0694D5C-0806-4D38-823C-FCE88DA2D21F}|Liberary.Infrastructure\\Liberary.Infrastructure.csproj|d:\\work\\repos\\testliberary\\liberary.infrastructure\\specifications\\specificationevaluator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C0694D5C-0806-4D38-823C-FCE88DA2D21F}|Liberary.Infrastructure\\Liberary.Infrastructure.csproj|solutionrelative:liberary.infrastructure\\specifications\\specificationevaluator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{22953ACA-9A68-46D5-885E-326EF5E706B1}|Liberary.Domain\\Liberary.Domain.csproj|d:\\work\\repos\\testliberary\\liberary.domain\\specifications\\basespecifications.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{22953ACA-9A68-46D5-885E-326EF5E706B1}|Liberary.Domain\\Liberary.Domain.csproj|solutionrelative:liberary.domain\\specifications\\basespecifications.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{C0694D5C-0806-4D38-823C-FCE88DA2D21F}|Liberary.Infrastructure\\Liberary.Infrastructure.csproj|d:\\work\\repos\\testliberary\\liberary.infrastructure\\repository\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0694D5C-0806-4D38-823C-FCE88DA2D21F}|Liberary.Infrastructure\\Liberary.Infrastructure.csproj|solutionrelative:liberary.infrastructure\\repository\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -50,136 +22,53 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "UnitOfWork.cs",
-              "DocumentMoniker": "D:\\Work\\Repos\\TESTLiberary\\Liberary.Infrastructure\\Repository\\UnitOfWork.cs",
-              "RelativeDocumentMoniker": "Liberary.Infrastructure\\Repository\\UnitOfWork.cs",
-              "ToolTip": "D:\\Work\\Repos\\TESTLiberary\\Liberary.Infrastructure\\Repository\\UnitOfWork.cs",
-              "RelativeToolTip": "Liberary.Infrastructure\\Repository\\UnitOfWork.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-07T14:13:45.889Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "IUnitOfWork.cs",
-              "DocumentMoniker": "D:\\Work\\Repos\\TESTLiberary\\Liberary.Domain\\Interface\\IUnitOfWork.cs",
-              "RelativeDocumentMoniker": "Liberary.Domain\\Interface\\IUnitOfWork.cs",
-              "ToolTip": "D:\\Work\\Repos\\TESTLiberary\\Liberary.Domain\\Interface\\IUnitOfWork.cs",
-              "RelativeToolTip": "Liberary.Domain\\Interface\\IUnitOfWork.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-07T14:13:08.822Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "GenericRepository.cs",
-              "DocumentMoniker": "D:\\Work\\Repos\\TESTLiberary\\Liberary.Infrastructure\\Repository\\GenericRepository.cs",
-              "RelativeDocumentMoniker": "Liberary.Infrastructure\\Repository\\GenericRepository.cs",
-              "ToolTip": "D:\\Work\\Repos\\TESTLiberary\\Liberary.Infrastructure\\Repository\\GenericRepository.cs",
-              "RelativeToolTip": "Liberary.Infrastructure\\Repository\\GenericRepository.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAAABwAAAAyAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-07T14:12:08.032Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "IGenericRepository.cs",
-              "DocumentMoniker": "D:\\Work\\Repos\\TESTLiberary\\Liberary.Domain\\Interface\\IGenericRepository.cs",
-              "RelativeDocumentMoniker": "Liberary.Domain\\Interface\\IGenericRepository.cs",
-              "ToolTip": "D:\\Work\\Repos\\TESTLiberary\\Liberary.Domain\\Interface\\IGenericRepository.cs",
-              "RelativeToolTip": "Liberary.Domain\\Interface\\IGenericRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAeAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-07T14:11:02.41Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Program.cs",
-              "DocumentMoniker": "D:\\Work\\Repos\\TESTLiberary\\TESTLiberary\\Program.cs",
-              "RelativeDocumentMoniker": "TESTLiberary\\Program.cs",
-              "ToolTip": "D:\\Work\\Repos\\TESTLiberary\\TESTLiberary\\Program.cs",
-              "RelativeToolTip": "TESTLiberary\\Program.cs",
-              "ViewState": "AgIAABQAAAAAAAAAAAAAAB8AAABCAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-07T12:40:07.841Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "BaseSpecifications.cs",
-              "DocumentMoniker": "D:\\Work\\Repos\\TESTLiberary\\Liberary.Domain\\Specifications\\BaseSpecifications.cs",
-              "RelativeDocumentMoniker": "Liberary.Domain\\Specifications\\BaseSpecifications.cs",
-              "ToolTip": "D:\\Work\\Repos\\TESTLiberary\\Liberary.Domain\\Specifications\\BaseSpecifications.cs",
-              "RelativeToolTip": "Liberary.Domain\\Specifications\\BaseSpecifications.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-07T00:38:15.217Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "SpecificationEvaluator.cs",
-              "DocumentMoniker": "D:\\Work\\Repos\\TESTLiberary\\Liberary.Infrastructure\\Specifications\\SpecificationEvaluator.cs",
-              "RelativeDocumentMoniker": "Liberary.Infrastructure\\Specifications\\SpecificationEvaluator.cs",
-              "ToolTip": "D:\\Work\\Repos\\TESTLiberary\\Liberary.Infrastructure\\Specifications\\SpecificationEvaluator.cs",
-              "RelativeToolTip": "Liberary.Infrastructure\\Specifications\\SpecificationEvaluator.cs",
-              "ViewState": "AgIAAAIAAAAAAAAAAAAcwBUAAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-07T00:38:15.244Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "BookRepository.cs",
-              "DocumentMoniker": "D:\\Work\\Repos\\TESTLiberary\\Liberary.Infrastructure\\Repository\\BookRepository.cs",
-              "RelativeDocumentMoniker": "Liberary.Infrastructure\\Repository\\BookRepository.cs",
-              "ToolTip": "D:\\Work\\Repos\\TESTLiberary\\Liberary.Infrastructure\\Repository\\BookRepository.cs",
-              "RelativeToolTip": "Liberary.Infrastructure\\Repository\\BookRepository.cs",
-              "ViewState": "AgIAABAAAAAAAAAAAAAywB0AAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-07T00:36:01.931Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
               "Title": "BookService.cs",
               "DocumentMoniker": "D:\\Work\\Repos\\TESTLiberary\\Liberary.Application\\Services\\BookService.cs",
               "RelativeDocumentMoniker": "Liberary.Application\\Services\\BookService.cs",
               "ToolTip": "D:\\Work\\Repos\\TESTLiberary\\Liberary.Application\\Services\\BookService.cs",
               "RelativeToolTip": "Liberary.Application\\Services\\BookService.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAAwB4AAAAIAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAA4AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-07T00:34:17.458Z",
+              "WhenOpened": "2025-10-07T15:56:19.545Z",
               "EditorCaption": ""
             },
             {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 0,
               "Title": "BooksController.cs",
               "DocumentMoniker": "D:\\Work\\Repos\\TESTLiberary\\TESTLiberary\\Controllers\\BooksController.cs",
               "RelativeDocumentMoniker": "TESTLiberary\\Controllers\\BooksController.cs",
               "ToolTip": "D:\\Work\\Repos\\TESTLiberary\\TESTLiberary\\Controllers\\BooksController.cs",
               "RelativeToolTip": "TESTLiberary\\Controllers\\BooksController.cs",
-              "ViewState": "AgIAACIAAAAAAAAAAAAywDAAAAAIAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAA4AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-07T00:31:23.972Z",
+              "WhenOpened": "2025-10-07T16:02:04.014Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GenericRepository.cs",
+              "DocumentMoniker": "D:\\Work\\Repos\\TESTLiberary\\Liberary.Infrastructure\\Repository\\GenericRepository.cs",
+              "RelativeDocumentMoniker": "Liberary.Infrastructure\\Repository\\GenericRepository.cs",
+              "ToolTip": "D:\\Work\\Repos\\TESTLiberary\\Liberary.Infrastructure\\Repository\\GenericRepository.cs",
+              "RelativeToolTip": "Liberary.Infrastructure\\Repository\\GenericRepository.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABAAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T16:02:55.819Z",
               "EditorCaption": ""
             }
           ]
