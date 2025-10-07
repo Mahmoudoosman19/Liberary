@@ -1,0 +1,11 @@
+D:\Work\Repos\TESTLiberary\Liberary.Domain\bin\Debug\net8.0\Liberary.Domain.deps.json
+D:\Work\Repos\TESTLiberary\Liberary.Domain\bin\Debug\net8.0\Liberary.Domain.dll
+D:\Work\Repos\TESTLiberary\Liberary.Domain\bin\Debug\net8.0\Liberary.Domain.pdb
+D:\Work\Repos\TESTLiberary\Liberary.Domain\obj\Debug\net8.0\Liberary.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Work\Repos\TESTLiberary\Liberary.Domain\obj\Debug\net8.0\Liberary.Domain.AssemblyInfoInputs.cache
+D:\Work\Repos\TESTLiberary\Liberary.Domain\obj\Debug\net8.0\Liberary.Domain.AssemblyInfo.cs
+D:\Work\Repos\TESTLiberary\Liberary.Domain\obj\Debug\net8.0\Liberary.Domain.csproj.CoreCompileInputs.cache
+D:\Work\Repos\TESTLiberary\Liberary.Domain\obj\Debug\net8.0\Liberary.Domain.dll
+D:\Work\Repos\TESTLiberary\Liberary.Domain\obj\Debug\net8.0\refint\Liberary.Domain.dll
+D:\Work\Repos\TESTLiberary\Liberary.Domain\obj\Debug\net8.0\Liberary.Domain.pdb
+D:\Work\Repos\TESTLiberary\Liberary.Domain\obj\Debug\net8.0\ref\Liberary.Domain.dll

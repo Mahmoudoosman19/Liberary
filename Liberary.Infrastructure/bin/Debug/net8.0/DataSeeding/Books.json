@@ -1,0 +1,122 @@
+[
+  {
+    
+    "Name": "Clean Code",
+    "Author": "Robert C. Martin",
+    "Year": 2008
+  },
+  {
+ 
+    "Name": "The Pragmatic Programmer",
+    "Author": "Andrew Hunt",
+    "Year": 1999
+  },
+  {
+  
+    "Name": "Design Patterns",
+    "Author": "Erich Gamma",
+    "Year": 1994
+  },
+  {
+ 
+    "Name": "Refactoring",
+    "Author": "Martin Fowler",
+    "Year": 1999
+  },
+  {
+ 
+    "Name": "Code Complete",
+    "Author": "Steve McConnell",
+    "Year": 2004
+  },
+  {
+   
+    "Name": "Domain-Driven Design",
+    "Author": "Eric Evans",
+    "Year": 2003
+  },
+  {
+    
+    "Name": "Head First Design Patterns",
+    "Author": "Eric Freeman",
+    "Year": 2004
+  },
+  {
+    
+    "Name": "You Don’t Know JS",
+    "Author": "Kyle Simpson",
+    "Year": 2015
+  },
+  {
+   
+    "Name": "Introduction to Algorithms",
+    "Author": "Thomas H. Cormen",
+    "Year": 2009
+  },
+  {
+
+    "Name": "The Mythical Man-Month",
+    "Author": "Frederick P. Brooks Jr.",
+    "Year": 1975
+  },
+  {
+ 
+    "Name": "Patterns of Enterprise Application Architecture",
+    "Author": "Martin Fowler",
+    "Year": 2002
+  },
+  {
+    
+    "Name": "The Clean Coder",
+    "Author": "Robert C. Martin",
+    "Year": 2011
+  },
+  {
+   
+    "Name": "Working Effectively with Legacy Code",
+    "Author": "Michael Feathers",
+    "Year": 2004
+  },
+  {
+  
+    "Name": "Clean Architecture",
+    "Author": "Robert C. Martin",
+    "Year": 2017
+  },
+  {
+
+    "Name": "Soft Skills",
+    "Author": "John Sonmez",
+    "Year": 2014
+  },
+  {
+ 
+    "Name": "Don’t Make Me Think",
+    "Author": "Steve Krug",
+    "Year": 2000
+  },
+  {
+
+    "Name": "Rework",
+    "Author": "Jason Fried",
+    "Year": 2010
+  },
+  {
+  
+    "Name": "The Art of Computer Programming",
+    "Author": "Donald Knuth",
+    "Year": 1968
+  },
+  {
+
+    "Name": "The Phoenix Project",
+    "Author": "Gene Kim",
+    "Year": 2013
+  },
+  {
+ 
+    "Name": "Accelerate",
+    "Author": "Nicole Forsgren",
+    "Year": 2018
+  }
+]
